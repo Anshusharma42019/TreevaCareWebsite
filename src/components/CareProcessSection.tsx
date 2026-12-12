@@ -55,7 +55,7 @@ export default function CareProcessSection() {
               Personalized Constitutional Care in Every Visit
             </h3>
             <p className="text-sm leading-relaxed text-[#132238]/75">
-              Whether you visit our Green Park clinic or join via HD video, our physicians take time
+              Whether you visit our Keshavpuram, Kalyanpur (Kanpur) clinic or join via HD video, our physicians take time
               to understand your complete health history and prepare exact-potency remedies in-house.
             </p>
             <div className="flex flex-wrap gap-4 pt-1 text-xs font-semibold text-emerald-700">

@@ -18,7 +18,8 @@ export const DEFAULT_CLINIC_SETTINGS: ClinicSettings = {
   id: "clinic-default",
   clinicName: "TreevaCare Homeopathy Clinic",
   tagline: "Holistic Constitutional & Classical Homeopathic Care",
-  address: "24 Green Park Avenue, New Delhi – 110016",
+  address:
+    "Krishna Complex, Keshavpuram, Kalyanpur, near Cylinder Chauraha, Kanpur, Uttar Pradesh 208019",
   phone: "+91 92353 84525",
   email: "care@treevacare.com",
   regNo: "TC-DEL-2026/0481",

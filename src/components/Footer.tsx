@@ -66,7 +66,10 @@ export default function Footer() {
           <ul className="mt-4 space-y-2.5 text-xs sm:text-sm">
             <li className="flex items-start gap-2">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-amber-300" />
-              <span>24 Green Park Avenue, New Delhi</span>
+              <span>
+                Krishna Complex, Keshavpuram, Kalyanpur, near Cylinder Chauraha,
+                Kanpur, UP 208019
+              </span>
             </li>
             <li className="flex items-center gap-2">
               <Phone className="h-4 w-4 shrink-0 text-amber-300" />

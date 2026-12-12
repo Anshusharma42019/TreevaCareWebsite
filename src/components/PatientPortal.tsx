@@ -346,7 +346,7 @@ export default function PatientPortal() {
                   <img src="${window.location.origin}/images/logo-trimmed.png" alt="TreevaCare Logo" style="height:40px;width:auto;object-fit:contain;flex-shrink:0;" />
                   <div>
                     <div class="brand">TreevaCare Homeopathy Clinic</div>
-                    <div class="meta">24 Green Park Avenue, New Delhi • +91 92353 84525 • care@treevacare.com</div>
+                    <div class="meta">Krishna Complex, Keshavpuram, Kalyanpur, near Cylinder Chauraha, Kanpur 208019 • +91 92353 84525 • care@treevacare.com</div>
                   </div>
                 </div>
                 <div class="meta" style="text-align:right">
@@ -1294,7 +1294,7 @@ export default function PatientPortal() {
                     TreevaCare Homeopathy Clinic
                   </h3>
                   <p className="text-[10px] text-[#132238]/70">
-                    24 Green Park Avenue, New Delhi • +91 92353 84525
+                    Krishna Complex, Keshavpuram, Kalyanpur, Kanpur • +91 92353 84525
                   </p>
                 </div>
               </div>

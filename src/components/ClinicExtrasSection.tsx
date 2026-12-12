@@ -172,7 +172,7 @@ export default function ClinicExtrasSection({
                 Visit Our Clinic
               </span>
               <h2 className="mt-2 font-serif text-3xl font-semibold text-[#132238]">
-                TreevaCare Homeopathy, New Delhi
+                TreevaCare Homeopathy, Kanpur
               </h2>
               <p className="mt-2 text-sm text-[#132238]/75">
                 Walk in for your scheduled consultation or connect with our physicians online from anywhere.
@@ -182,7 +182,10 @@ export default function ClinicExtrasSection({
             <div className="space-y-3 text-sm text-[#132238]/85">
               <div className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" />
-                <span>24 Green Park Avenue, New Delhi – 110016</span>
+                <span>
+                  Krishna Complex, Keshavpuram, Kalyanpur, near Cylinder Chauraha,
+                  Kanpur, Uttar Pradesh 208019
+                </span>
               </div>
               <div className="flex items-center gap-3">
                 <Clock className="h-5 w-5 shrink-0 text-amber-700" />
@@ -198,7 +201,7 @@ export default function ClinicExtrasSection({
 
             <div className="flex flex-wrap gap-3 pt-1">
               <a
-                href="https://maps.google.com/?q=Green+Park+New+Delhi+110016"
+                href="https://www.google.com/maps/search/?api=1&query=Krishna+Complex+Keshavpuram+Kalyanpur+Cylinder+Chauraha+Kanpur+Uttar+Pradesh+208019"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-[#132238] px-5 py-2.5 text-xs font-bold text-amber-300 hover:bg-slate-800"
@@ -218,8 +221,8 @@ export default function ClinicExtrasSection({
 
           <div className="overflow-hidden rounded-2xl border border-slate-900/10 bg-[#faf7f2]">
             <iframe
-              title="TreevaCare Clinic Location Map"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=77.1950%2C28.5200%2C77.2180%2C28.5660&layer=mapnik&marker=28.5588%2C77.2065"
+              title="TreevaCare Homeopathy Kanpur Location Map"
+              src="https://maps.google.com/maps?q=Krishna+Complex,+Keshavpuram,+Kalyanpur,+Cylinder+Chauraha,+Kanpur,+Uttar+Pradesh+208019&t=&z=16&ie=UTF8&iwloc=&output=embed"
               className="h-64 w-full border-0 sm:h-72"
               loading="lazy"
             />

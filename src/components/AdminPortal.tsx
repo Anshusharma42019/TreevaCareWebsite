@@ -55,7 +55,8 @@ const DEFAULT_CLINIC_SETTINGS: ClinicSettings = {
   id: "clinic-default",
   clinicName: "TreevaCare Homeopathy Clinic",
   tagline: "Holistic Constitutional & Classical Homeopathic Care",
-  address: "24 Green Park Avenue, New Delhi – 110016",
+  address:
+    "Krishna Complex, Keshavpuram, Kalyanpur, near Cylinder Chauraha, Kanpur, Uttar Pradesh 208019",
   phone: "+91 92353 84525",
   email: "care@treevacare.com",
   regNo: "TC-DEL-2026/0481",
@@ -1219,7 +1220,7 @@ export default function AdminPortal() {
             <div class="footer">
               <div>
                 <div>Not valid for medico-legal purposes • Please bring Patient ID on next visit</div>
-                <div>TreevaCare Homeopathy Clinic • New Delhi</div>
+                <div>TreevaCare Homeopathy Clinic • Kanpur</div>
               </div>
               <div class="sig">
                 ${apt.doctorName}
@@ -5799,7 +5800,7 @@ export default function AdminPortal() {
               <div className="flex items-end justify-between border-t border-[#132238] pt-2.5 text-[10px] text-[#132238]/70">
                 <div>
                   <p>Not valid for medico-legal purposes • Please bring Patient ID on next visit</p>
-                  <p>TreevaCare Homeopathy Clinic • New Delhi</p>
+                  <p>TreevaCare Homeopathy Clinic • Kanpur</p>
                 </div>
                 <div className="w-44 border-t border-[#132238] pt-1 text-center font-medium text-[#132238]">
                   <p>{printPreview.apt.doctorName}</p>
