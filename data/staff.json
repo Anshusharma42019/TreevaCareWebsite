@@ -1,0 +1,65 @@
+[
+  {
+    "id": "staff-admin-1",
+    "name": "Clinic Administrator",
+    "email": "admin@treevacare.com",
+    "password": "admin123",
+    "role": "admin",
+    "active": true,
+    "createdAt": "2026-12-07T09:27:10.995Z"
+  },
+  {
+    "id": "staff-doc-ananya",
+    "name": "Dr. Ananya Sharma",
+    "email": "ananya@treevacare.com",
+    "password": "doctor123",
+    "role": "doctor",
+    "doctorId": "dr-ananya-sharma",
+    "qualification": "BHMS, MD (Hom.)",
+    "specialty": "Skin & Dermatology Specialist",
+    "active": true,
+    "createdAt": "2026-12-07T09:27:10.995Z"
+  },
+  {
+    "id": "staff-doc-rohan",
+    "name": "Dr. Rohan Verma",
+    "email": "rohan@treevacare.com",
+    "password": "doctor123",
+    "role": "doctor",
+    "doctorId": "dr-rohan-verma",
+    "qualification": "BHMS, PG Dip.",
+    "specialty": "Male Health & Wellness Specialist",
+    "active": true,
+    "createdAt": "2026-12-07T09:27:10.995Z"
+  },
+  {
+    "id": "staff-doc-meera",
+    "name": "Dr. Meera Nair",
+    "email": "meera@treevacare.com",
+    "password": "doctor123",
+    "role": "doctor",
+    "doctorId": "dr-meera-nair",
+    "qualification": "BHMS, MD (Repertory)",
+    "specialty": "Ortho & Joint Care Specialist",
+    "active": true,
+    "createdAt": "2026-12-07T09:27:10.995Z"
+  },
+  {
+    "id": "staff-front-1",
+    "name": "Frontdesk Reception",
+    "email": "frontdesk@treevacare.com",
+    "password": "front123",
+    "role": "frontdesk",
+    "active": true,
+    "createdAt": "2026-12-07T09:27:10.995Z"
+  },
+  {
+    "id": "staff-1796708957974",
+    "name": "Clinic Super Admin",
+    "email": "superadmin@treevacare.com",
+    "password": "Password123",
+    "role": "admin",
+    "active": true,
+    "createdAt": "2026-12-08T05:49:17.975Z"
+  }
+]
