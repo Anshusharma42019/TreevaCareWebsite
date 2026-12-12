@@ -13,6 +13,9 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  experimental: {
+    turbopackPluginRuntimeStrategy: "workerThreads",
+  },
 };
 
 export default nextConfig;
