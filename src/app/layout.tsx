@@ -11,8 +11,9 @@ export const metadata: Metadata = {
   description:
     "TreevaCare Homeopathy offers personalized constitutional homeopathic treatment for skin, hair, respiratory, hormonal, and chronic conditions. Book an online or in-clinic appointment today.",
   icons: {
-    icon: "/images/logo-trimmed.png",
-    apple: "/images/logo-trimmed.png",
+    icon: "/images/Glossy XluxTech IT Solutions Logo.png",
+    shortcut: "/images/Glossy XluxTech IT Solutions Logo.png",
+    apple: "/images/Glossy XluxTech IT Solutions Logo.png",
   },
   openGraph: {
     title: "TreevaCare Homeopathy | Gentle, Root-Cause Holistic Healing",
