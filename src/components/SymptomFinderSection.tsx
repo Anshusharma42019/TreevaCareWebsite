@@ -21,7 +21,7 @@ const CONCERN_MATCHES: ConcernMatch[] = [
     id: "ortho-joint",
     label: "Ortho: Knee, Back & Sciatica",
     treatmentId: "ortho-care",
-    doctorId: "dr-meera-nair",
+    doctorId: "dr-rohan-verma",
     approach:
       "Targets deep joint inflammation, cartilage wear, and nerve compression (sciatica/spondylosis) so mobility returns without daily painkillers.",
     timeline: "Pain & stiffness ease in 3–5 weeks; full plan 3–6 months",
@@ -66,7 +66,7 @@ const CONCERN_MATCHES: ConcernMatch[] = [
     id: "skin-eczema-psoriasis",
     label: "Skin: Eczema, Psoriasis & Acne",
     treatmentId: "skin-care",
-    doctorId: "dr-ananya-sharma",
+    doctorId: "dr-rohan-verma",
     approach:
       "Calms overactive skin immunity and gut-skin triggers behind itching, scaling, stubborn acne, and pigmentation without steroid creams.",
     timeline: "Itching & flare-ups calm in 3–5 weeks; clear skin 3–6 months",
