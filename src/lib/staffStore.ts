@@ -37,7 +37,7 @@ function buildSeedStaff(): StaffUser[] {
     },
     {
       id: "staff-doc-ananya",
-      name: "Dr. Ananya Sharma",
+      name: "Dr. Deepika Rathore",
       email: "ananya@treevacare.com",
       password: "doctor123",
       role: "doctor",
@@ -50,7 +50,7 @@ function buildSeedStaff(): StaffUser[] {
     },
     {
       id: "staff-doc-rohan",
-      name: "Dr. Rohan Verma",
+      name: "Dr. Satyam Vaishya",
       email: "rohan@treevacare.com",
       password: "doctor123",
       role: "doctor",
@@ -63,7 +63,7 @@ function buildSeedStaff(): StaffUser[] {
     },
     {
       id: "staff-doc-meera",
-      name: "Dr. Meera Nair",
+      name: "Dr. Satyendra Singh",
       email: "meera@treevacare.com",
       password: "doctor123",
       role: "doctor",

@@ -94,15 +94,15 @@ export const TREATMENTS: Treatment[] = [
 export const DOCTORS: Doctor[] = [
   {
     id: "dr-ananya-sharma",
-    name: "Dr. Ananya Sharma",
+    name: "Dr. Deepika Rathore",
     qualification: "BHMS, MD (Hom.)",
     specialty: "Skin & Dermatology Specialist",
     experience: "14+ Years Experience",
     languages: "English, Hindi",
     fee: 200,
     nextAvailable: "Today, 4:30 PM",
-    initials: "AS",
-    image: "/images/doctor-ananya-young.jpg",
+    initials: "DR",
+    image: "/images/Deepika Rathore.jpeg",
     bio: "Classical constitutional homeopath specializing in eczema, psoriasis, chronic acne, pigmentation, and steroid-free skin recovery.",
     registrationNo: "CCH/DEL-4821",
     education: "Nehru Homoeopathic Medical College, New Delhi",
@@ -121,15 +121,15 @@ export const DOCTORS: Doctor[] = [
   },
   {
     id: "dr-rohan-verma",
-    name: "Dr. Rohan Verma",
+    name: "Dr. Satyam Vaishya",
     qualification: "BHMS, PG Dip. (Clinical Hom.)",
     specialty: "Male Health & Wellness Specialist",
     experience: "11+ Years Experience",
     languages: "English, Hindi, Marathi",
     fee: 200,
     nextAvailable: "Today, 6:00 PM",
-    initials: "RV",
-    image: "/images/doctor-rohan.jpg",
+    initials: "SV",
+    image: "/images/Satyam Vaishya.jpeg",
     bio: "Dedicated to discreet men's health consultations—covering vitality, stamina, prostate care, and stress-related fatigue.",
     registrationNo: "CCH/MH-6194",
     education: "CMP Homoeopathic Medical College, Mumbai",
@@ -148,15 +148,15 @@ export const DOCTORS: Doctor[] = [
   },
   {
     id: "dr-meera-nair",
-    name: "Dr. Meera Nair",
+    name: "Dr. Satyendra Singh",
     qualification: "BHMS, MD (Repertory)",
     specialty: "Ortho & Joint Care Specialist",
     experience: "16+ Years Experience",
     languages: "English, Hindi, Malayalam",
     fee: 200,
     nextAvailable: "Tomorrow, 10:30 AM",
-    initials: "MN",
-    image: "/images/doctor-meera.jpg",
+    initials: "SS",
+    image: "/images/Satyendra Singh.jpeg",
     bio: "Senior consultant with deep expertise in osteoarthritis, sciatica, cervical spondylosis, and chronic joint mobility.",
     registrationNo: "CCH/KL-3309",
     education: "Govt. Homoeopathic Medical College, Kozhikode",
@@ -203,7 +203,7 @@ export const TESTIMONIALS: Testimonial[] = [
     location: "Delhi NCR",
     condition: "Skin — Chronic Eczema",
     quote:
-      "After years of steroid creams giving only temporary relief, Dr. Ananya's treatment cleared my skin gently within 4 months. My itching is completely gone.",
+      "After years of steroid creams giving only temporary relief, Dr. Deepika's treatment cleared my skin gently within 4 months. My itching is completely gone.",
     rating: 5,
   },
   {
@@ -212,7 +212,7 @@ export const TESTIMONIALS: Testimonial[] = [
     location: "Pune",
     condition: "Ortho — Knee Arthritis & Sciatica",
     quote:
-      "Climbing stairs used to be painful every morning. With Dr. Meera's ortho homeopathy plan, my knee stiffness reduced dramatically without daily painkillers.",
+      "Climbing stairs used to be painful every morning. With Dr. Satyendra's ortho homeopathy plan, my knee stiffness reduced dramatically without daily painkillers.",
     rating: 5,
   },
   {
@@ -221,7 +221,7 @@ export const TESTIMONIALS: Testimonial[] = [
     location: "Bengaluru",
     condition: "Male Health & Vitality",
     quote:
-      "The video consultation with Dr. Rohan was completely private and comfortable. My energy, sleep, and overall confidence improved naturally within weeks.",
+      "The video consultation with Dr. Satyam was completely private and comfortable. My energy, sleep, and overall confidence improved naturally within weeks.",
     rating: 5,
   },
 ];

@@ -138,7 +138,7 @@ export default function HeroSection({ onQuickBook }: HeroSectionProps) {
                 TreevaCare Clinic
               </p>
               <p className="mt-1 text-sm text-slate-200/85">
-                Next available with Dr. Ananya Sharma (MD Hom.) today at{" "}
+                Next available with Dr. Deepika Rathore (MD Hom.) today at{" "}
                 <span className="font-semibold text-amber-300">4:30 PM &amp; 5:30 PM</span>.
               </p>
 
