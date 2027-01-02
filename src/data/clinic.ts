@@ -122,7 +122,7 @@ export const DOCTORS: Doctor[] = [
   {
     id: "dr-rohan-verma",
     name: "Dr. Satyam Vaishya",
-    qualification: "BHMS, PG Dip. (Clinical Hom.)",
+    qualification: "BHMS",
     specialty: "Male Health & Wellness Specialist",
     experience: "11+ Years Experience",
     languages: "English, Hindi, Marathi",
@@ -131,7 +131,7 @@ export const DOCTORS: Doctor[] = [
     initials: "SV",
     image: "/images/Satyam Vaishya.jpeg",
     bio: "Dedicated to discreet men's health consultations—covering vitality, stamina, prostate care, and stress-related fatigue.",
-    registrationNo: "CCH/MH-6194",
+    registrationNo: "H043206",
     education: "CMP Homoeopathic Medical College, Mumbai",
     clinicTimings: "Mon–Sat • 11:00 AM – 8:00 PM",
     consultationDuration: "30 Min Private Consultation",

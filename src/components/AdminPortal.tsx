@@ -1069,6 +1069,11 @@ export default function AdminPortal() {
       apt.prescriptions && apt.prescriptions.length > 0
         ? apt.prescriptions[apt.prescriptions.length - 1]
         : null;
+    const medTotal = latestRx?.medicineTotal ?? apt.medicineTotal ?? 0;
+    const showItemPrices = Boolean(
+      latestRx?.items?.some((m) => typeof m.price === "number" && m.price > 0) ||
+        medTotal > 0
+    );
 
     const rxBodyHtml =
       latestRx?.items && latestRx.items.length > 0
@@ -1081,6 +1086,7 @@ export default function AdminPortal() {
                  <th style="padding:6px 8px;font-weight:200;">Frequency</th>
                  <th style="padding:6px 8px;font-weight:200;">Timing</th>
                  <th style="padding:6px;font-weight:200;">Duration</th>
+                 ${showItemPrices ? `<th style="padding:6px 8px;font-weight:200;text-align:right;">Price (₹)</th>` : ""}
                </tr>
              </thead>
              <tbody>
@@ -1094,12 +1100,21 @@ export default function AdminPortal() {
                    <td style="padding:7px 8px;">${m.frequency}</td>
                    <td style="padding:7px 8px;">${m.timing}</td>
                    <td style="padding:7px 6px;font-weight:400;">${m.duration}</td>
+                   ${showItemPrices ? `<td style="padding:7px 8px;text-align:right;font-weight:600;">${typeof m.price === "number" && m.price > 0 ? `₹${m.price.toLocaleString("en-IN")}` : "—"}</td>` : ""}
                  </tr>`
           )
           .join("")}
              </tbody>
            </table>`
         : `<div style="white-space:pre-line;margin-top:8px;line-height:1.5;font-size:11px;">${apt.doctorNotes || "To be updated by physician."}</div>`;
+
+    const medicineBillHtml =
+      medTotal > 0
+        ? `<div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-top:1px solid #cbd5e1;font-size:11.5px;color:#132238;">
+             <div><strong>Pharmacy Status:</strong> ${latestRx?.pharmacyStatus ?? apt.pharmacyStatus ?? "Pending"}</div>
+             <div style="font-size:12.5px;"><strong>Total Medicine Bill: ₹${medTotal.toLocaleString("en-IN")}</strong></div>
+           </div>`
+        : "";
 
     doc.open();
     doc.write(`
@@ -1202,6 +1217,7 @@ export default function AdminPortal() {
                          <span>Prescribed Homeopathic Medicines</span>
                        </div>
                        ${rxBodyHtml}
+                       ${medicineBillHtml}
                        <div class="followup-row">
                          <div>Next Follow-Up: ${apt.followUpDays ? `After ${apt.followUpDays} Days` : "As advised"}</div>
                          <div>Refill Reference: ${apt.patientId || apt.bookingId}</div>
@@ -5725,49 +5741,85 @@ export default function AdminPortal() {
                           printPreview.apt.prescriptions.length - 1
                           ]
                           : null;
-                      if (latestRx?.items && latestRx.items.length > 0) {
-                        return (
-                          <div className="overflow-x-auto">
-                            <table className="w-full text-left text-[11px]">
-                              <thead className="border-y border-slate-300 bg-slate-50 text-[9.5px] uppercase tracking-wider text-[#132238]/70">
-                                <tr>
-                                  <th className="py-1.5 px-1.5 font-semibold">#</th>
-                                  <th className="py-1.5 px-2 font-semibold">Medicine Name</th>
-                                  <th className="py-1.5 px-2 font-semibold">Dose &amp; Form</th>
-                                  <th className="py-1.5 px-2 font-semibold">Frequency</th>
-                                  <th className="py-1.5 px-2 font-semibold">Timing</th>
-                                  <th className="py-1.5 px-2 font-semibold">Duration</th>
-                                </tr>
-                              </thead>
-                              <tbody className="divide-y divide-slate-200">
-                                {latestRx.items.map((m, idx) => (
-                                  <tr key={`${m.name}-${idx}`}>
-                                    <td className="py-1.5 px-1.5 font-medium text-amber-700">
-                                      {idx + 1}
-                                    </td>
-                                    <td className="py-1.5 px-2 font-medium">
-                                      {m.name}
-                                    </td>
-                                    <td className="py-1.5 px-2">
-                                      {formatDoseText(m.quantity, m.doseForm)}
-                                    </td>
-                                    <td className="py-1.5 px-2">{m.frequency}</td>
-                                    <td className="py-1.5 px-2">{m.timing}</td>
-                                    <td className="py-1.5 px-2">
-                                      {m.duration}
-                                    </td>
-                                  </tr>
-                                ))}
-                              </tbody>
-                            </table>
-                          </div>
-                        );
-                      }
+                      const medTotal =
+                        latestRx?.medicineTotal ??
+                        printPreview.apt.medicineTotal ??
+                        0;
+                      const showItemPrices = Boolean(
+                        latestRx?.items?.some(
+                          (m) => typeof m.price === "number" && m.price > 0
+                        ) || medTotal > 0
+                      );
                       return (
-                        <p className="whitespace-pre-line text-[11px]">
-                          {printPreview.apt.doctorNotes ||
-                            "To be updated by physician."}
-                        </p>
+                        <>
+                          {latestRx?.items && latestRx.items.length > 0 ? (
+                            <div className="overflow-x-auto">
+                              <table className="w-full text-left text-[11px]">
+                                <thead className="border-y border-slate-300 bg-slate-50 text-[9.5px] uppercase tracking-wider text-[#132238]/70">
+                                  <tr>
+                                    <th className="py-1.5 px-1.5 font-semibold">#</th>
+                                    <th className="py-1.5 px-2 font-semibold">Medicine Name</th>
+                                    <th className="py-1.5 px-2 font-semibold">Dose &amp; Form</th>
+                                    <th className="py-1.5 px-2 font-semibold">Frequency</th>
+                                    <th className="py-1.5 px-2 font-semibold">Timing</th>
+                                    <th className="py-1.5 px-2 font-semibold">Duration</th>
+                                    {showItemPrices && (
+                                      <th className="py-1.5 px-2 text-right font-semibold">
+                                        Price (₹)
+                                      </th>
+                                    )}
+                                  </tr>
+                                </thead>
+                                <tbody className="divide-y divide-slate-200">
+                                  {latestRx.items.map((m, idx) => (
+                                    <tr key={`${m.name}-${idx}`}>
+                                      <td className="py-1.5 px-1.5 font-medium text-amber-700">
+                                        {idx + 1}
+                                      </td>
+                                      <td className="py-1.5 px-2 font-medium">
+                                        {m.name}
+                                      </td>
+                                      <td className="py-1.5 px-2">
+                                        {formatDoseText(m.quantity, m.doseForm)}
+                                      </td>
+                                      <td className="py-1.5 px-2">{m.frequency}</td>
+                                      <td className="py-1.5 px-2">{m.timing}</td>
+                                      <td className="py-1.5 px-2">
+                                        {m.duration}
+                                      </td>
+                                      {showItemPrices && (
+                                        <td className="py-1.5 px-2 text-right font-semibold">
+                                          {typeof m.price === "number" && m.price > 0
+                                            ? `₹${m.price.toLocaleString("en-IN")}`
+                                            : "—"}
+                                        </td>
+                                      )}
+                                    </tr>
+                                  ))}
+                                </tbody>
+                              </table>
+                            </div>
+                          ) : (
+                            <p className="whitespace-pre-line text-[11px]">
+                              {printPreview.apt.doctorNotes ||
+                                "To be updated by physician."}
+                            </p>
+                          )}
+                          {medTotal > 0 && (
+                            <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 border-t border-slate-300 pt-2 text-[11px] text-[#132238]">
+                              <span>
+                                <strong>Pharmacy Status:</strong>{" "}
+                                {latestRx?.pharmacyStatus ??
+                                  printPreview.apt.pharmacyStatus ??
+                                  "Pending"}
+                              </span>
+                              <span className="text-xs font-bold">
+                                Total Medicine Bill: ₹
+                                {medTotal.toLocaleString("en-IN")}
+                              </span>
+                            </div>
+                          )}
+                        </>
                       );
                     })()}
                   </div>

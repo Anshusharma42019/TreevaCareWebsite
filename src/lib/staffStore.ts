@@ -55,7 +55,7 @@ function buildSeedStaff(): StaffUser[] {
       password: "doctor123",
       role: "doctor",
       doctorId: "dr-rohan-verma",
-      qualification: "BHMS, PG Dip.",
+      qualification: "BHMS",
       specialty: "Male Health & Wellness Specialist",
       fee: 200,
       active: true,
