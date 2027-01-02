@@ -1133,7 +1133,7 @@ export default function AdminPortal() {
             .brand { font-family: Georgia, serif; font-size: 19px; font-weight: 200; color: #132238; }
             .tagline { font-size: 9.5px; font-weight: 200; color: #b45309; margin-top: 2px; text-transform: uppercase; letter-spacing: 0.06em; }
             .clinic-meta { font-size: 10px; color: #475569; margin-top: 3px; line-height: 1.4; }
-            .ref-box { text-align: right; font-size: 10px; color: #334155; line-height: 1.55; }
+            .ref-box { text-align: right; font-size: 10px; color: #334155; line-height: 1.55; white-space: nowrap; flex-shrink: 0; }
             .token-badge { font-size: 11px; font-weight: 200; color: #b45309; }
             .patient-strip { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 6px 16px; padding: 8px 0 10px 0; border-bottom: 1px solid #cbd5e1; margin-bottom: 14px; font-size: 11px; }
             .lbl { font-size: 9px; font-weight: 200; text-transform: uppercase; letter-spacing: 0.05em; color: #64748b; display: block; margin-bottom: 1px; }
@@ -5631,8 +5631,8 @@ export default function AdminPortal() {
                     </p>
                   </div>
                 </div>
-                <div className="flex items-start gap-3">
-                  <div className="text-right text-[10px] text-[#132238]/85 space-y-0.5">
+                <div className="flex shrink-0 items-start gap-3">
+                  <div className="whitespace-nowrap text-right text-[10px] text-[#132238]/85 space-y-0.5">
                     {printPreview.apt.tokenNumber && (
                       <p className="font-semibold text-amber-700">
                         Token #{printPreview.apt.tokenNumber}
