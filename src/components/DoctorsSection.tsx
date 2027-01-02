@@ -336,7 +336,9 @@ export default function DoctorsSection({
 
   const extendedTeamIds = new Set(["dr-ananya-sharma", "dr-meera-nair"]);
   const primaryDoctors = doctors.filter((doc) => !extendedTeamIds.has(doc.id));
-  const extendedTeam = doctors.filter((doc) => extendedTeamIds.has(doc.id));
+  const extendedTeam = DOCTORS.filter((doc) => extendedTeamIds.has(doc.id)).map(
+    (seedDoc) => doctors.find((d) => d.id === seedDoc.id) ?? seedDoc
+  );
 
   const primaryGridClass =
     primaryDoctors.length === 2
